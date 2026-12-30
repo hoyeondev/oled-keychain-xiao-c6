@@ -2,11 +2,10 @@
 # OLED 키링 (XIAO ESP32-C6 + SH1106 SPI)
 
 <p align="center">
-<img width="45%"  alt="KakaoTalk_20261217_153514666_01" src="https://github.com/user-attachments/assets/de28d89b-ede4-406c-bf81-ac984d4310da" />
-<img width="45%" alt="IMG_6130" src="https://github.com/user-attachments/assets/b1525646-39e0-4f24-afef-11004c57a139" />
+<img width="180" height="320" alt="NQXS2180" src="https://github.com/user-attachments/assets/ffed106a-5b76-4cf8-98ca-c60f963bf532" />
 </p>
 
-<img width="180" height="320" alt="NQXS2180" src="https://github.com/user-attachments/assets/ffed106a-5b76-4cf8-98ca-c60f963bf532" />
+
 
 1.3인치 OLED에 눈과 입 표정 애니메이션을 띄우는 작은 키링
 
